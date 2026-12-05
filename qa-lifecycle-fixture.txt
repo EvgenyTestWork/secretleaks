@@ -1,0 +1,1 @@
+Harmless fixture note for the staging lifecycle test.
