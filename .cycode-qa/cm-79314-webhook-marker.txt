@@ -1,0 +1,1 @@
+Temporary synthetic code-scanning lifecycle test.
