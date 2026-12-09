@@ -1,0 +1,5 @@
+disable-default-queries: true
+queries:
+  - uses: ./.github/codeql/webhook-fresh
+paths:
+  - webhook_fixtures
