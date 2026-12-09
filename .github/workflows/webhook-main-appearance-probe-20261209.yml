@@ -1,0 +1,10 @@
+name: Code scanning main branch appearance test
+
+on: workflow_dispatch
+
+jobs:
+  probe:
+    if: ${{ false }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo 'Code scanning test fixture'
