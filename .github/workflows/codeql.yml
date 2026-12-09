@@ -13,7 +13,7 @@ name: "CodeQL Advanced"
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "webhook-test/sast-password-logging-branch-b-20261209" ]
   pull_request:
     branches: [ "main" ]
   schedule:
