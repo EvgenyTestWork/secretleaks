@@ -1,5 +1,9 @@
 """SAST fixture for logging a generated dummy password."""
 
+# Extra lines let us compare CodeQL locations across scans.
+# The reported expression stays identical.
+
+
 from uuid import uuid4
 
 
